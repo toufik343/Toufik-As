@@ -1,0 +1,176 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>ToufikAg</title>
+    
+</head>
+<body style="background-color:blue; color:white;">
+    <form action="template.php" >
+       <fieldset>
+        <legend>Personal Information</legend>
+        <label for="txt">First Name</label>
+        <input id="txt"  type="text" placeholder="First Name" name="user" required minlength="2" maxlength="20"><br><br>
+        <label>Last Name</label>
+        <input type ="text" name="test" placeholder="Last Name" maxlength="15"><br><br>
+        <label for="birth">your birthday required</label><br>
+        <select name="day" id="birth" required>
+        <option value="one">1</option>
+        <option value="two">2</option>
+        <option value="three" >3</option>
+        <option value="four">4</option>
+        <option value="fave">5</option>
+        <option value="sex">6</option>
+        <option value="seven">7</option>
+        <option value="eight">8</option>
+        <option value="nine">9</option>
+        <option value="ten">10</option>
+        <option value="eleven">11</option>
+        <option value="twelve">12</option>
+        <option value="thirteen">13</option>
+        <option value="fourteen">14</option>
+        <option value="fifteen">15</option>
+        <option value="sixteen">16</option>
+        <option value="seventeen">17</option>
+        <option value="eighteen">18</option>
+        <option value="nineteen">19</option>
+        <option value="twenty">20</option>
+        <option value="twentyone">21</option>
+        <option value="twentytwo">22</option>
+        <option value="twentythree" selected>23</option>
+        <option value="twentyfour">24</option>
+        <option value="twentyfive">25</option>
+        <option value="twentysix">26</option>
+        <option value="twentyseven">27</option>
+        <option value="twentyeight">28</option>
+        <option value="twentynine">29</option>
+        <option value="thirty">30</option>
+        <option value="thirtyone">31</option>
+        </select>
+        <select name="month" id="birth" required >
+        <optgroup label="winter">
+          <option value="jan" selected>January</option>
+          <option value="feb">February</option>
+          <option value="mar">March</option>
+        </optgroup>
+        <optgroup label="spring">
+         <option value="apr">April</option>
+         <option value="may">May</option>
+         <option value="jun">June</option>
+        </optgroup>
+        <optgroup label="summer">
+         <option value="jul">July</option>
+         <option value="aug">August</option>
+         <option value="sep">September</option>
+        </optgroup>
+        <optgroup label="fal">
+         <option value="oct">October</option>
+         <option value="nov">November</option>
+         <option value="dec">December</option>
+        </optgroup>
+       </select>
+       </select>
+        <select name="year" id="birth">
+        <option value="1990">1990</option>
+        <option value="1991">1991</option>
+        <option value="1992">1992</option>
+        <option value="1993">1993</option>
+        <option value="1994">1994</option>
+        <option value="1995">1995</option>
+        <option value="1996">1996</option>
+        <option value="1997">1997</option>
+        <option value="1998">1998</option>
+        <option value="1999">1999</option>
+        <option value="2000">2000</option>
+        <option value="2001">2001</option>
+        <option value="2002">2002</option>
+        <option value="2003">2003</option>
+        <option value="2004" selected>2004</option>
+        <option value="2005">2005</option>
+        <option value="2006">2006</option>
+        <option value="2007">2007</option>
+        <option value="2008">2008</option>
+        <option value="2009">2009</option>
+        <option value="2010">2010</option>
+        <option value="2011">2011</option>
+        <option value="2012">2012</option>
+        <option value="2013">2013</option>
+        <option value="2014">2014</option>
+        <option value="2015">2015</option>
+        <option value="2016">2016</option>
+        <option value="2017">2017</option>
+        <option value="2018">2018</option>
+        <option value="2019">2019</option>
+        <option value="2020">2020</option>
+        <option value="2021">2021</option>
+        <option value="2022">2022</option>
+        <option value="2023">2023</option>
+        <option value="2024">2024</option>
+        <option value="2025">2025</option>
+        <option value="2026">2026</option>
+        </select><br><br>
+       <label for="cnty">your country </label>
+        <select name="country" id="cnty" required>
+        <option value="algeria">Algeria</option>
+        <option value="tunisia">Tunisia</option>
+        <option value="maroc">Maroc</option>
+        <option value="libya">Libya</option>
+        <option value="egypt">Egypt</option>
+        <option value="sudan">Sudan</option>
+        <option value="mauritania">Mauritania</option>
+        <option value="mali">Mali</option>
+        <option value="niger">Niger</option>
+        <option value="chad">Chad</option>
+        <option value="somalia">Somalia</option>
+        <option value="djibouti">Djibouti</option>
+        <option value="comoros">Comoros</option>
+        <option value="cape verde">Cape Verde</option>
+        <option value="equatorial guinea">Equatorial Guinea</option>
+        <option value="gabon">Gabon</option>
+        <option value="congo">Congo</option>
+        <option value="angola">Angola</option>
+        <option value="cameroon">Cameroon</option>
+        </select><br><br>
+        </datalist>
+        <label for="gender">Gender</label><br>
+       Male <input type="radio" value="Male" name="gender" checked required>
+       Female <input type="radio" value="Female" name="gender" required><br><br>
+       <label for="languages programing">how many programming languages do you know?</label><br>
+       <input id="languages programing" type="checkbox" value="2" name="languages" disabled>javascript<br>
+       <input id="languages programing" type="checkbox" value="3" name="languages">python<br>
+       <input id="languages programing" type="checkbox" value="4" name="languages">java<br>
+       <input id="languages programing" type="checkbox" value="5" name="languages">Ruby<br> 
+        <br>
+        <label>Email</label>
+        <input type="email" placeholder="Enter your email" required><br><br>
+        <label>Tel</label>
+        <input type="tel" placeholder="Enter your phone number" required><br><br>
+        <label for="pass" >password</label>
+        <input  id="pass" type="password" placeholder="Enter your password" name="password" required>
+        <br><br>
+        <input type="file" multiple><br><br>
+       </fieldset>
+       <fieldset>
+        <legend>Other Information</legend>
+         <label for="feedback" >your feedback</label><br>
+        <textarea name="feedback" id="feedback" cols="30" rows="5" minlength="50" maxlength="200"></textarea>
+        <br><br>
+        <label for="quantity">quantity</label><br>
+        <input type="number" id="quantity" name="quantity" min="0" max="100" step="5">
+        <br><br>
+        <label for="date">submit date</label><br>
+        <input type="datetime-local" id="date" name="date">
+        <br><br>
+        <label for="color">choose a color</label><br>
+        <input type="color" id="color" name="color"> 
+        <br><br>
+        <input type="url"><br><br>
+    <button type="reset" value="reset">reset</button><br><br>
+     <input  type="submit" value="Sign Up"><br><br> 
+       </fieldset>  
+    </form>
+
+
+</body>
+</html>
